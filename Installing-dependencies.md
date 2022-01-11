@@ -1,3 +1,8 @@
+## cookiecutter
+
+- Requires cookiecutter >= 1.7.2
+- Install it from [here](https://cookiecutter.readthedocs.io/en/1.7.2/installation.html)
+
 ## NodeJS
 
 - Requires nodejs >= 10 (or any latest release)
